@@ -7,3 +7,6 @@ Welcome to the ApprovalTests.Net wiki!
 ### Extensions of ApprovalTests
 
 [ObjectApproval](https://github.com/SimonCropp/ObjectApproval) allows  verification  of complex object models using Json.net.
+
+### Documentation in other blogs
+[Lars-Erik Aabech: exploiting ApprovalTests for clearer tests](http://blog.aabech.no/archive/exploiting-approvaltests-for-clearer-tests/)

@@ -3,3 +3,7 @@ Welcome to the ApprovalTests.Net wiki!
 [[Testing Rest]]
 
 [[Controlling where approved files are saved]]
+
+### Extensions of ApprovalTests
+
+[ObjectApproval](https://github.com/SimonCropp/ObjectApproval) allows  verification  of complex object models using Json.net.

@@ -10,3 +10,5 @@ Welcome to the ApprovalTests.Net wiki!
 
 ### Documentation in other blogs
 [Lars-Erik Aabech: exploiting ApprovalTests for clearer tests](http://blog.aabech.no/archive/exploiting-approvaltests-for-clearer-tests/)
+
+[James Counts: clarify your test intention with ApprovalTests](https://ihadthisideaonce.com/2013/09/23/clarify-your-test-intention-with-approvaltests/)
